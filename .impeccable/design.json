@@ -1,0 +1,65 @@
+{
+  "name": "SEZLink \u2014 The Industrial Atlas",
+  "direction": "Dark navy analytical panels for figures and maps, a warm-white working canvas with white cards, and one teal accent reserved for the primary action, selection and progress. The Johor\u2013Singapore corridor is an original schematic drawn from the true positions of its places; every figure is computed by the service for the signed-in business.",
+  "tokens": {
+    "ground": {
+      "canvas": "#f5f6f4",
+      "surface": "#ffffff",
+      "surface2": "#eef1f1",
+      "navy950": "#0b1522",
+      "navy900": "#101d2d",
+      "navy800": "#1c2b3a",
+      "line": "#e1e6ea"
+    },
+    "text": {
+      "ink": "#1c2b3a",
+      "ink2": "#41536a",
+      "ink3": "#53657b",
+      "paper": "#f5f6f4",
+      "onDark2": "#b9c6d2",
+      "onDark3": "#9db0c1"
+    },
+    "accent": {
+      "teal500": "#2d8278",
+      "teal600": "#24706a",
+      "teal700": "#1f625c",
+      "teal300": "#8fc8bf",
+      "teal100": "#ddefea"
+    },
+    "status": {
+      "verified": "#14713a",
+      "declared": "#2b5d8c",
+      "needsVerification": "#8a5600",
+      "gap": "#b3261e",
+      "missingEvidence": "#54667b"
+    },
+    "typography": {
+      "display": "Manrope Variable (@fontsource-variable/manrope)",
+      "sans": "Inter Variable (@fontsource-variable/inter)",
+      "mono": "IBM Plex Mono 400/500/600 (@fontsource/ibm-plex-mono)"
+    },
+    "radius": {
+      "sm": "8px",
+      "md": "10px",
+      "card": "14px",
+      "frame": "18px"
+    },
+    "control": {
+      "input": "44px",
+      "button": "40px",
+      "buttonLarge": "44px"
+    }
+  },
+  "signatureComponents": [
+    "CorridorAtlasMap",
+    "CorridorLinks",
+    "ReadinessDimensionTable",
+    "EvidenceDocumentPanel",
+    "RequirementSpan",
+    "RelationshipMap",
+    "ConsortiumNetwork",
+    "CapacityAllocationView",
+    "ConstraintReport",
+    "StatusMark"
+  ]
+}

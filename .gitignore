@@ -1,0 +1,17 @@
+# Local environment
+.env
+.DS_Store
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database and uploaded files
+backend/sezlink.db
+backend/sezlink.db-*
+storage/
+
+# Semantic model downloaded on first use (fastembed)
+.cache/

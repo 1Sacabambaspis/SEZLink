@@ -1,0 +1,472 @@
+{
+ "label": "Labelled retrieval checks over the synthetic demonstration documents. Each entry names the document, the page and the exact wording a correct answer must contain. The numbers it produces describe this small synthetic set, not real-world performance.",
+ "k": 5,
+ "queries": [
+  {
+   "id": "q01",
+   "type": "exact_term",
+   "query": "Until when is our ISO 9001 certificate valid?",
+   "targets": [
+    {
+     "document": "ISO-9001-Certificate-demo.pdf",
+     "page": 1,
+     "anchor": "Valid until 14 August 2027"
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "type": "paraphrase",
+   "query": "What is the scope of our quality certification?",
+   "targets": [
+    {
+     "document": "ISO-9001-Certificate-demo.pdf",
+     "page": 1,
+     "anchor": "Scope: precision machining of aluminium and stainless-steel components"
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "type": "identifier",
+   "query": "MY-QMS-0142-2024",
+   "targets": [
+    {
+     "document": "ISO-9001-Certificate-demo.pdf",
+     "page": 1,
+     "anchor": "MY-QMS-0142-2024"
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "type": "paraphrase",
+   "query": "How many units did we finish in March?",
+   "targets": [
+    {
+     "document": "Production-Records-2026-demo.pdf",
+     "page": 1,
+     "anchor": "March 3,010"
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "type": "paraphrase",
+   "query": "Were we running above capacity in the second half of the year?",
+   "targets": [
+    {
+     "document": "Production-Records-2026-demo.pdf",
+     "page": 2,
+     "anchor": "averaged 103 percent"
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "type": "paraphrase",
+   "query": "How reliable are our deliveries?",
+   "targets": [
+    {
+     "document": "Delivery-KPI-2026-demo.pdf",
+     "page": 1,
+     "anchor": "Rolling twelve-month on-time delivery: 96 percent"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "type": "mixed",
+   "query": "When is the height gauge next due for calibration?",
+   "targets": [
+    {
+     "document": "Calibration-Register-demo.pdf",
+     "page": 1,
+     "anchor": "Height gauge (1): 12 months: 2026-05-18: 2027-05-17"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "type": "paraphrase",
+   "query": "Who calibrates our measuring instruments?",
+   "targets": [
+    {
+     "document": "Calibration-Register-demo.pdf",
+     "page": 1,
+     "anchor": "All instruments are calibrated by an accredited laboratory"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "type": "paraphrase",
+   "query": "What is the tightest tolerance we can hold on enclosures?",
+   "targets": [
+    {
+     "document": "Machinery-List-demo.pdf",
+     "page": 1,
+     "anchor": "Achieved part tolerance on aluminium enclosures"
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "type": "paraphrase",
+   "query": "What size bar can the lathe take?",
+   "targets": [
+    {
+     "document": "Machinery-List-demo.pdf",
+     "page": 2,
+     "anchor": "Bar capacity 51 mm"
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "type": "paraphrase",
+   "query": "Who looks after servicing the machines?",
+   "targets": [
+    {
+     "document": "Machinery-List-demo.pdf",
+     "page": 2,
+     "anchor": "Maintenance is carried out by the machine operators between runs"
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "type": "exact_term",
+   "query": "How much electricity did we use in August?",
+   "targets": [
+    {
+     "document": "Energy-Records-2026-demo.pdf",
+     "page": 1,
+     "anchor": "August 20,900 kWh"
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "type": "paraphrase",
+   "query": "Where do the energy figures come from?",
+   "targets": [
+    {
+     "document": "Energy-Records-2026-demo.pdf",
+     "page": 1,
+     "anchor": "Figures are taken from utility bills and pump records"
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "type": "identifier",
+   "query": "INV-2026-1108",
+   "targets": [
+    {
+     "document": "E-Invoice-Samples-demo.pdf",
+     "page": 1,
+     "anchor": "INV-2026-1108"
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "type": "paraphrase",
+   "query": "How are invoices issued?",
+   "targets": [
+    {
+     "document": "E-Invoice-Samples-demo.pdf",
+     "page": 1,
+     "anchor": "Invoices are issued through the accounting software's e-Invoice function"
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "type": "paraphrase",
+   "query": "Was any part reworked after inspection?",
+   "targets": [
+    {
+     "document": "Inspection-Records-Samples-demo.pdf",
+     "page": 2,
+     "anchor": "re-worked and re-inspected"
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "type": "paraphrase",
+   "query": "Where are inspection results written down?",
+   "targets": [
+    {
+     "document": "Inspection-Records-Samples-demo.pdf",
+     "page": 2,
+     "anchor": "Results are entered in the shared workbook at the inspection bench"
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "type": "mixed",
+   "query": "What monthly volume must a supplier sustain for the semiconductor enclosures?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 4,
+     "anchor": "not fewer than 5,000 units per month"
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "type": "paraphrase",
+   "query": "How quickly must deliveries be made after a call-off?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 4,
+     "anchor": "within ten working days of each call-off"
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "type": "paraphrase",
+   "query": "How must purchase orders be acknowledged?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 5,
+     "anchor": "digital order-confirmation process"
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "type": "paraphrase",
+   "query": "Is an environmental certificate required?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 7,
+     "anchor": "ISO 14001 certificate or publish an environmental disclosure"
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "type": "paraphrase",
+   "query": "What insurance cover must the supplier carry?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 8,
+     "anchor": "product liability insurance of not less than RM 1,000,000"
+    },
+    {
+     "document": "Control-Panels-RFQ-demo.pdf",
+     "page": 4,
+     "anchor": "product liability insurance of not less than RM 1,000,000"
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "type": "exact_term",
+   "query": "When is the response due for the enclosures tender?",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 1,
+     "anchor": "Response due: 30 November 2026"
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "type": "mixed",
+   "query": "Do we need certified welders for the switchgear enclosures?",
+   "targets": [
+    {
+     "document": "Switchgear-Enclosures-RFQ-demo.pdf",
+     "page": 3,
+     "anchor": "spot and MIG welding capability with certified welders"
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "type": "identifier",
+   "query": "NADCAP",
+   "targets": [
+    {
+     "document": "Aerospace-Brackets-RFQ-demo.pdf",
+     "page": 3,
+     "anchor": "NADCAP accreditation"
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "type": "mixed",
+   "query": "Is cleanroom packing needed for the medical housings?",
+   "targets": [
+    {
+     "document": "Medical-Housings-RFQ-demo.pdf",
+     "page": 3,
+     "anchor": "clean-room packing capability"
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "type": "paraphrase",
+   "query": "How much notice must we give for a customer audit?",
+   "targets": [
+    {
+     "document": "Medical-Housings-RFQ-demo.pdf",
+     "page": 4,
+     "anchor": "customer audits of its facility with five working days' notice"
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "type": "paraphrase",
+   "query": "Is wire-cutting mandatory for the fixtures tender?",
+   "targets": [
+    {
+     "document": "Machined-Fixtures-RFQ-demo.pdf",
+     "page": 3,
+     "anchor": "Wire-cut and grinding capability is desirable"
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "type": "paraphrase",
+   "query": "How long are heat numbers retained?",
+   "targets": [
+    {
+     "document": "QC-Procedure-AeroSelatan-demo.pdf",
+     "page": 2,
+     "anchor": "retained for ten years"
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "type": "exact_term",
+   "query": "How often is planned maintenance carried out?",
+   "targets": [
+    {
+     "document": "Production-Records-AeroSelatan-demo.pdf",
+     "page": 1,
+     "anchor": "500-hour intervals"
+    }
+   ]
+  },
+  {
+   "id": "q31",
+   "type": "exact_term",
+   "query": "calibration records",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 6,
+     "anchor": "calibration records for all measuring equipment"
+    },
+    {
+     "document": "Calibration-Register-demo.pdf",
+     "page": 1,
+     "anchor": "Calibration Register"
+    }
+   ]
+  },
+  {
+   "id": "q32",
+   "type": "identifier",
+   "query": "ISO 14001",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 7,
+     "anchor": "ISO 14001 certificate"
+    }
+   ]
+  },
+  {
+   "id": "q33",
+   "type": "mixed",
+   "query": "Which company is named on the quality certificate?",
+   "targets": [
+    {
+     "document": "ISO-9001-Certificate-demo.pdf",
+     "page": 1,
+     "anchor": "TepatTek Precision (synthetic company)"
+    }
+   ]
+  },
+  {
+   "id": "q34",
+   "type": "exact_term",
+   "query": "delivery within ten working days",
+   "targets": [
+    {
+     "document": "Supplier-Requirements_Enclosures_RFP-demo.pdf",
+     "page": 4,
+     "anchor": "within ten working days of each call-off"
+    }
+   ]
+  },
+  {
+   "id": "q35",
+   "type": "exact_term",
+   "query": "What was our on-time delivery percentage?",
+   "targets": [
+    {
+     "document": "Delivery-KPI-2026-demo.pdf",
+     "page": 1,
+     "anchor": "Rolling twelve-month on-time delivery: 96 percent"
+    }
+   ]
+  },
+  {
+   "id": "q36",
+   "type": "everyday",
+   "query": "Which machines can cut metal in five directions at once?",
+   "targets": [
+    {
+     "document": "Machinery-List-demo.pdf",
+     "page": 1,
+     "anchor": "5-axis vertical machining centre"
+    }
+   ]
+  },
+  {
+   "id": "q37",
+   "type": "everyday",
+   "query": "How precise are our parts?",
+   "targets": [
+    {
+     "document": "Machinery-List-demo.pdf",
+     "page": 1,
+     "anchor": "Achieved part tolerance on aluminium enclosures: ±0.01 mm"
+    }
+   ]
+  },
+  {
+   "id": "q38",
+   "type": "everyday",
+   "query": "How much extra could we make if we ran Saturdays?",
+   "targets": [
+    {
+     "document": "Production-Records-2026-demo.pdf",
+     "page": 2,
+     "anchor": "using Saturday shifts"
+    }
+   ]
+  }
+ ]
+}

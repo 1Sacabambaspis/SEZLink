@@ -1,0 +1,618 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* ─────────────────────────────────────────────────────────────────────────────
+   SEZLink design system: "Industrial Atlas"
+   Premium Editorial + Precision Enterprise UI + Industrial Intelligence.
+   Every colour, size and duration the interface uses is declared here first.
+   ───────────────────────────────────────────────────────────────────────────── */
+
+@theme {
+  /* Brand: Midnight Navy → Industrial Slate → Steel Blue */
+  --color-navy-950: #0b1522;
+  --color-navy-900: #101d2d;
+  --color-navy-800: #1c2b3a;
+  --color-navy-700: #27394b;
+  --color-navy-600: #35536d;
+  --color-navy-500: #5b7c99;
+  --color-navy-400: #8fa9c0;
+  --color-navy-300: #b9c6d2;
+
+  /* Text on light grounds: primary, secondary, muted, placeholder */
+  --color-ink: #1c2b3a;
+  --color-ink-2: #41536a;
+  --color-ink-3: #53657b;
+  --color-ink-4: #5b6d83;
+
+  /* Grounds and lines */
+  --color-canvas: #f5f6f4;
+  --color-surface: #ffffff;
+  --color-surface-2: #eef1f1;
+  --color-line: #e1e6ea;
+  --color-line-2: #cfd7de;
+  --color-line-3: #aebac7;
+
+  /* Signal Teal ramp; Soft Mint is the 100 step */
+  --color-teal-900: #0f3a36;
+  --color-teal-800: #174b46;
+  --color-teal-700: #1f625c;
+  --color-teal-600: #24706a;
+  --color-teal-500: #2d8278;
+  --color-teal-400: #4a9e93;
+  --color-teal-300: #8fc8bf;
+  --color-teal-200: #bfe0d9;
+  --color-teal-100: #ddefea;
+  --color-teal-50: #eff7f4;
+
+  /* Text on dark grounds */
+  --color-paper: #f5f6f4;
+  --color-on-dark-2: #b9c6d2;
+  --color-on-dark-3: #9db0c1;
+  --color-on-dark-4: #8ca0b3;
+
+  /* The four kinds of evidence information, and the other states. Each has a text colour and a tint. */
+  --color-success: #14713a;
+  --color-success-tint: #dcf2e5;
+  --color-declared: #2b5d8c;
+  --color-declared-soft: #5b86b3;
+  --color-declared-tint: #e2eaf3;
+  --color-warning: #8a5600;
+  --color-warning-bar: #b07614;
+  --color-warning-tint: #fbefd8;
+  --color-danger: #b3261e;
+  --color-danger-tint: #fbe5e3;
+  --color-na: #54667b;
+  --color-na-tint: #edf0f3;
+  --color-info: #2b5d8c;
+  --color-info-tint: #e2eaf3;
+
+  /* Type: Manrope carries headings and figures, Inter the text, IBM Plex Mono codes, references and units */
+  --font-display: "Manrope Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1.45;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.5;
+  --text-support: 0.8125rem;
+  --text-support--line-height: 1.5;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.6;
+  --text-page: 2rem;
+  --text-page--line-height: 1.15;
+  --text-page--letter-spacing: -0.02em;
+  --text-section: 1.75rem;
+  --text-section--line-height: 1.2;
+  --text-section--letter-spacing: -0.015em;
+  --text-hero: clamp(2.375rem, 1.1rem + 4.2vw, 4.25rem);
+  --text-hero--line-height: 1.03;
+  --text-hero--letter-spacing: -0.028em;
+
+  /* Corners: 8–10px on controls, 14px on cards, 18–24px on large frames */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-2xl: 24px;
+  --radius-3xl: 32px;
+
+  /* Elevation: navy-tinted, always an offset with a soft blur */
+  --shadow-xs: 0 1px 2px rgba(16, 29, 45, 0.06);
+  --shadow-sm: 0 1px 2px rgba(16, 29, 45, 0.06), 0 2px 8px -2px rgba(16, 29, 45, 0.08);
+  --shadow-md: 0 2px 4px rgba(16, 29, 45, 0.04), 0 12px 28px -8px rgba(16, 29, 45, 0.14);
+  --shadow-lg: 0 4px 10px rgba(16, 29, 45, 0.06), 0 24px 48px -12px rgba(16, 29, 45, 0.26);
+  --shadow-pop: 0 0 0 1px rgba(16, 29, 45, 0.04), 0 8px 16px -4px rgba(16, 29, 45, 0.12), 0 24px 48px -12px rgba(16, 29, 45, 0.24);
+  --shadow-button: inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 1px 2px rgba(16, 29, 45, 0.18), 0 6px 14px -6px rgba(45, 130, 120, 0.7);
+  --shadow-button-hover: inset 0 1px 0 rgba(255, 255, 255, 0.24), 0 2px 4px rgba(16, 29, 45, 0.14), 0 10px 22px -8px rgba(45, 130, 120, 0.8);
+
+  --ease-out-quint: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Motion: feedback, routine state change, view transition, one authored entrance */
+  --duration-fast: 120ms;
+  --duration-base: 160ms;
+  --duration-view: 220ms;
+  --duration-focal: 640ms;
+}
+
+:root {
+  /* Gradients. Used where they add depth or identity: the hero, the primary action, section changes, dark panels. */
+  --grad-hero:
+    radial-gradient(ellipse 85% 70% at 80% 8%, rgba(45, 130, 120, 0.46) 0%, rgba(45, 130, 120, 0) 62%),
+    linear-gradient(158deg, #101d2d 0%, #1c2b3a 56%, #263d50 100%);
+  --grad-panel: linear-gradient(152deg, #101d2d 0%, #17293b 100%);
+  --grad-panel-glow: radial-gradient(60% 55% at 88% 0%, rgba(45, 130, 120, 0.3) 0%, rgba(45, 130, 120, 0) 72%);
+  --grad-section-down: linear-gradient(180deg, #ffffff 0%, #f5f6f4 100%);
+  --grad-section-up: linear-gradient(180deg, #f5f6f4 0%, #ffffff 100%);
+  --grad-shade: linear-gradient(180deg, rgba(16, 29, 45, 0) 40%, rgba(16, 29, 45, 0.72) 100%);
+  --grad-veil: linear-gradient(100deg, rgba(16, 29, 45, 0.94) 0%, rgba(16, 29, 45, 0.62) 46%, rgba(28, 43, 58, 0.28) 100%);
+  --grad-mesh:
+    radial-gradient(ellipse 70% 60% at 15% 105%, rgba(45, 130, 120, 0.2) 0%, rgba(45, 130, 120, 0) 70%),
+    linear-gradient(180deg, #ffffff 0%, #f1f4f3 100%);
+
+  --sidebar-w: 248px;
+  --topbar-h: 64px;
+
+  --radius: var(--radius-md);
+}
+
+@theme inline {
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-card-foreground: var(--color-card-foreground);
+  --color-popover: var(--color-popover);
+  --color-popover-foreground: var(--color-popover-foreground);
+  --color-primary: var(--color-primary);
+  --color-primary-foreground: var(--color-primary-foreground);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-secondary-foreground);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-accent: var(--color-accent);
+  --color-accent-foreground: var(--color-accent-foreground);
+  --color-destructive: var(--color-destructive);
+  --color-border: var(--color-border);
+  --color-input: var(--color-input);
+  --color-ring: var(--color-ring);
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-line);
+  }
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-optical-sizing: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    caret-color: var(--color-teal-600);
+  }
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    overflow-x: clip;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+  /* Headings break evenly; prose avoids a lone last word. Both are ignored where unsupported. */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-teal-200);
+    color: var(--color-teal-900);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-teal-500);
+    outline-offset: 2px;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-ink-4);
+    opacity: 1;
+  }
+  input[type="checkbox"],
+  input[type="radio"] {
+    accent-color: var(--color-teal-600);
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-line-2);
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-clip: padding-box;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+@layer components {
+  /*
+   * The one filled teal action. A solid colour that can transition, under a translucent sheen confined to the
+   * top and bottom edges so the label always sits on at least 4.5:1. Hover deepens the sheen and lifts the shadow.
+   */
+  .btn-primary {
+    background-color: #2d8278;
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.16) 0%, rgba(255, 255, 255, 0) 22%, rgba(11, 21, 34, 0) 78%, rgba(11, 21, 34, 0.1) 100%);
+    box-shadow: var(--shadow-button);
+  }
+  .btn-primary:hover {
+    background-color: #27736b;
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 255, 255, 0) 24%, rgba(11, 21, 34, 0) 72%, rgba(11, 21, 34, 0.14) 100%);
+    box-shadow: var(--shadow-button-hover);
+  }
+  .btn-primary:active {
+    background-color: #1f625c;
+    background-image: none;
+    box-shadow: inset 0 1px 3px rgba(11, 21, 34, 0.38);
+  }
+
+  .panel-dark {
+    background-color: var(--color-navy-900);
+    background-image: var(--grad-panel-glow), var(--grad-panel);
+    color: var(--color-paper);
+  }
+  .hero-gradient {
+    background-color: var(--color-navy-900);
+    background-image: var(--grad-hero);
+  }
+
+  .input {
+    height: 2.75rem;
+    width: 100%;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-line-3);
+    background-color: var(--color-surface);
+    padding: 0 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--color-ink);
+    outline: none;
+    transition:
+      border-color var(--duration-fast) ease-out,
+      box-shadow var(--duration-fast) ease-out;
+  }
+  .input:hover {
+    border-color: var(--color-ink-3);
+  }
+  .input:focus-visible,
+  .input:focus {
+    outline: none;
+    border-color: var(--color-teal-500);
+    box-shadow: 0 0 0 3px color-mix(in oklab, var(--color-teal-500) 22%, transparent);
+  }
+  .input::placeholder {
+    color: var(--color-ink-4);
+  }
+  select.input {
+    appearance: none;
+    padding-right: 2.25rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2353667b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-position: right 0.65rem center;
+    background-repeat: no-repeat;
+  }
+  /* The compact size for toolbars and filters, the height of a standard button beside it */
+  .input-sm {
+    height: 2.5rem;
+  }
+  textarea.input {
+    height: auto;
+    padding-top: 0.55rem;
+    padding-bottom: 0.55rem;
+    line-height: 1.55;
+  }
+  /* The dark-panel form of the same control */
+  .input-on-dark {
+    border-color: rgba(255, 255, 255, 0.18);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: var(--color-paper);
+  }
+  .input-on-dark::placeholder {
+    color: var(--color-on-dark-3);
+  }
+  .input-on-dark:hover {
+    border-color: rgba(255, 255, 255, 0.34);
+  }
+  .input-on-dark:focus {
+    border-color: var(--color-teal-300);
+    box-shadow: 0 0 0 3px rgba(45, 130, 120, 0.45);
+  }
+
+  /* Evidence glyphs: shape carries the state as well as colour */
+  .glyph-declared {
+    border: 1.5px solid var(--color-declared);
+    background-color: color-mix(in oklab, var(--color-declared) 34%, white);
+  }
+  .glyph-review {
+    border: 1.5px solid var(--color-warning);
+    background: linear-gradient(135deg, var(--color-warning) 50%, color-mix(in oklab, var(--color-warning) 18%, white) 50%);
+  }
+
+  /* Work that is really under way and cannot be measured: a line in motion, never a percentage. */
+  .progress-line {
+    position: relative;
+    overflow: hidden;
+    height: 3px;
+    border-radius: 999px;
+    background-color: var(--color-teal-100);
+  }
+  .progress-line::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    left: 0;
+    width: 38%;
+    border-radius: 999px;
+    background-color: var(--color-teal-500);
+    animation: indeterminate 1.3s var(--ease-out-quint) infinite;
+  }
+
+  .skeleton {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background-color: var(--color-surface-2);
+  }
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.7) 50%, transparent 100%);
+    animation: shimmer 1.6s infinite;
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-line-2) transparent;
+  }
+  .scroll-dark {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Motion. Each class is one job: arrive, grow, appear, slide. Reduced motion is handled below. */
+  /* `backwards`, not `both`: once the entrance has finished the wrapper must stop being a stacking context, so a
+     dialog that opens inside a page can rise above the fixed sidebar. */
+  .m-rise {
+    animation: rise-in var(--duration-view) var(--ease-out-quint) backwards;
+  }
+  .m-fade {
+    animation: fade-in var(--duration-base) ease-out both;
+  }
+  .m-grow {
+    transform-origin: left center;
+    animation: grow-x 700ms var(--ease-out-quint) both;
+  }
+  .m-grow-y {
+    transform-origin: bottom center;
+    animation: grow-y 700ms var(--ease-out-quint) both;
+  }
+  .m-pop {
+    animation: pop-in 180ms var(--ease-out-quint) both;
+  }
+  .m-slide-left {
+    animation: slide-in-left 260ms var(--ease-out-quint) both;
+  }
+  .m-drift {
+    animation: drift 26s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+  .tab-panel {
+    animation: fade-in var(--duration-base) ease-out both;
+  }
+  /* Goods moving along the corridor: a repeating dash that travels one way. */
+  .route-flow {
+    animation: route-flow 2.2s linear infinite;
+  }
+  /* The landing page's corridor illustration: each link draws in from the business, one after another,
+     and the district of the selected tender keeps a ring spreading from it. */
+  .link-draw {
+    stroke-dasharray: 100 100;
+    animation: link-draw 1100ms var(--ease-out-quint) both;
+  }
+  .node-ping {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: node-ping 2.4s ease-out infinite;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes indeterminate {
+  from {
+    transform: translateX(-110%);
+  }
+  to {
+    transform: translateX(370%);
+  }
+}
+@keyframes route-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+@keyframes link-draw {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes node-ping {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  70%,
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@keyframes progress-pulse {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes grow-y {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes slide-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: none;
+  }
+}
+@keyframes shimmer {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(100%);
+  }
+}
+@keyframes drift {
+  from {
+    transform: translate3d(-2%, -1%, 0) scale(1);
+  }
+  to {
+    transform: translate3d(2%, 2%, 0) scale(1.06);
+  }
+}
+@keyframes draw-stroke {
+  from {
+    stroke-dashoffset: var(--draw-length, 600);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/*
+ * Reduced motion: movement goes, meaning stays. Entrances and growth end in their final state at once,
+ * the hero does not drift and skeletons do not shimmer, while colour, opacity and shadow changes that
+ * confirm an action stay, capped so nothing lingers.
+ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .m-rise,
+  .m-grow,
+  .m-grow-y,
+  .m-pop,
+  .m-slide-left,
+  .m-drift,
+  .route-flow,
+  .link-draw,
+  .node-ping {
+    animation: none;
+  }
+  .tab-panel {
+    animation-duration: 100ms;
+  }
+  .skeleton::after {
+    animation: none;
+    display: none;
+  }
+  /* Work still in progress is still shown: the line stops moving and breathes instead. */
+  .progress-line::after {
+    width: 100%;
+    animation: progress-pulse 1.2s ease-in-out infinite alternate;
+  }
+  *,
+  ::before,
+  ::after {
+    transition-duration: 100ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Print stylesheet for the exported business report (/reports) */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1c2b3a !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+  }
+  @page {
+    size: A4;
+    margin: 14mm 15mm;
+  }
+}
