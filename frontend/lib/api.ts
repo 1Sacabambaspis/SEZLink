@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { EvidenceRef, Locator, SourceRef } from "./types";
 
-const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "/api";
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE || "/api/v1";
 
 /** For the person using the workspace. The developer hint lives in the error view's expandable technical detail. */
 export const API_UNREACHABLE_MESSAGE =
